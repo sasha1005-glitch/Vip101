@@ -11,6 +11,9 @@
   <meta property="og:title" content="張倚綺小姐 專屬保障檢視報告" />
   <meta property="og:description" content="VIP 專屬隱私保護文件・請輸入您的專屬密碼開啟檢視" />
   <meta property="og:image" content="https://sasha1005-glitch.github.io/Vip101/preview.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -369,4 +372,453 @@
               <button
                 type="button"
                 onclick="toggleDrawer('drawer-2', 'arrow-2')"
-                class="w-full px-3.5 py-2.5 flex items-center justify-between text-xs sm:text-sm font-bold text-brandBlueDark hover:bg
+                class="w-full px-3.5 py-2.5 flex items-center justify-between text-xs sm:text-sm font-bold text-brandBlueDark hover:bg-slate-100 transition"
+              >
+                <span class="flex items-center gap-1.5">
+                  <span class="h-2 w-2 rounded-full bg-brandBlue"></span>
+                  <span>本次新增規劃明細（3 項）</span>
+                </span>
+                <span id="arrow-2" class="text-xs font-extrabold text-brandBlue">點擊展開 ▾</span>
+              </button>
+              <div id="drawer-2" class="hidden border-t border-slate-200 bg-white px-3.5 py-2.5 space-y-2 text-xs sm:text-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-ink">手術醫療定期健康保險附約</span>
+                  <span class="font-bold text-brandBlue shrink-0">住院/門診手術及處置定額</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-ink">特定處置與醫材補助附約</span>
+                  <span class="font-bold text-brandBlue shrink-0">特定處置最高 3.5 萬・醫材 1.5 萬</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-ink">意外創傷縫合給付附約</span>
+                  <span class="font-bold text-brandBlue shrink-0">創傷縫合 4,000～6,000 元/次</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 項目 03 -->
+      <article
+        id="card-03"
+        onclick="toggleCard(3)"
+        class="cursor-pointer rounded-2xl bg-white border-2 border-slate-200 hover:border-brandBlue/50 shadow-sm p-4 sm:p-5 flex flex-col justify-between transition"
+      >
+        <div>
+          <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
+            <div class="flex items-center gap-2">
+              <span class="rounded-md bg-brandBlue px-2.5 py-1 text-xs font-extrabold text-white whitespace-nowrap">項目 03</span>
+              <h3 class="text-base sm:text-lg font-extrabold text-ink">重大傷病與防癌一次金</h3>
+            </div>
+            <button
+              id="card-toggle-btn-3"
+              type="button"
+              onclick="event.stopPropagation(); toggleCard(3);"
+              class="rounded-lg bg-brandBlueSoft px-3 py-1.5 text-xs font-bold text-brandBlueDark hover:bg-blue-100 transition whitespace-nowrap"
+            >
+              檢視規劃補強後 ➔
+            </button>
+          </div>
+
+          <!-- 原保單既有保障 -->
+          <div id="orig-3" class="mt-3">
+            <div class="flex items-center gap-1.5 text-xs sm:text-sm font-extrabold text-brandBlueDark mb-2.5">
+              <span class="h-2 w-2 rounded-full bg-brandBlue"></span>
+              <span>原保單既有保障</span>
+            </div>
+            <dl class="divide-y divide-slate-100 text-sm sm:text-[15px]">
+              <div class="py-2 flex items-center justify-between gap-3">
+                <dt class="text-muted whitespace-nowrap">重度癌症一次金：</dt>
+                <dd class="font-bold text-ink text-right whitespace-nowrap">17 萬元</dd>
+              </div>
+              <div class="py-2 flex items-center justify-between gap-3">
+                <dt class="text-muted whitespace-nowrap">初期／輕度癌症一次金：</dt>
+                <dd class="font-extrabold text-dangerRed text-right whitespace-nowrap">未涵蓋</dd>
+              </div>
+              <div class="py-2 flex items-center justify-between gap-3">
+                <dt class="text-muted whitespace-nowrap">重大傷病一次金：</dt>
+                <dd class="font-extrabold text-dangerRed text-right whitespace-nowrap">未涵蓋</dd>
+              </div>
+            </dl>
+            <div class="mt-2 rounded-xl bg-dangerSoft border border-red-200/80 px-3.5 py-2.5 text-xs sm:text-sm text-dangerRed font-medium leading-relaxed">
+              ⚠ 癌症標靶與免疫療程動輒數十萬至上百萬元，原重度防癌一次金僅 17 萬且缺重大傷病一次金，初期治療備用金偏低。
+            </div>
+          </div>
+
+          <!-- 規劃補強後總保障 -->
+          <div id="upg-3" class="mt-3 hidden">
+            <div class="flex items-center gap-1.5 text-xs sm:text-sm font-extrabold text-brandBlue mb-2.5">
+              <span class="h-2 w-2 rounded-full bg-brandGold"></span>
+              <span>規劃補強後總保障</span>
+            </div>
+
+            <div class="rounded-xl bg-gradient-to-br from-brandBlueDark to-brandBlue p-4 text-white shadow-inner">
+              <dl class="divide-y divide-white/15">
+                <div class="py-2 first:pt-0 flex items-center justify-between gap-2">
+                  <dt class="text-sm sm:text-base font-semibold text-white whitespace-nowrap">重度癌症一次金</dt>
+                  <dd class="text-right whitespace-nowrap">
+                    <span class="text-xs text-white/85 mr-1.5">原 17 萬 ➔</span>
+                    <span class="text-base sm:text-[17px] font-extrabold text-brandGold">合計 67 萬元</span>
+                  </dd>
+                </div>
+                <div class="py-2 flex items-center justify-between gap-2">
+                  <dt class="text-sm sm:text-base font-semibold text-white whitespace-nowrap">初期／輕度癌症</dt>
+                  <dd class="text-right whitespace-nowrap">
+                    <span class="text-xs text-white/85 mr-1.5">原未涵蓋 ➔</span>
+                    <span class="text-base sm:text-[17px] font-extrabold text-brandGold">5 萬／10 萬元</span>
+                  </dd>
+                </div>
+                <div class="py-2 last:pb-0 flex items-center justify-between gap-2">
+                  <dt class="text-sm sm:text-base font-semibold text-white whitespace-nowrap">重大傷病一次金</dt>
+                  <dd class="text-right whitespace-nowrap">
+                    <span class="text-xs text-white/85 mr-1.5">原未涵蓋 ➔</span>
+                    <span class="text-base sm:text-[17px] font-extrabold text-brandGold">50 萬元</span>
+                  </dd>
+                </div>
+              </dl>
+              <p class="mt-2.5 pt-2 border-t border-white/15 text-xs text-white/85">
+                ※ 另含癌症住院日額與重度癌症豁免保費機制。
+              </p>
+            </div>
+
+            <!-- 可點擊滑開的本次新增規劃明細（預設收合） -->
+            <div onclick="event.stopPropagation();" class="mt-3 rounded-xl border border-slate-200 bg-slate-50/90 overflow-hidden">
+              <button
+                type="button"
+                onclick="toggleDrawer('drawer-3', 'arrow-3')"
+                class="w-full px-3.5 py-2.5 flex items-center justify-between text-xs sm:text-sm font-bold text-brandBlueDark hover:bg-slate-100 transition"
+              >
+                <span class="flex items-center gap-1.5">
+                  <span class="h-2 w-2 rounded-full bg-brandBlue"></span>
+                  <span>本次新增規劃明細（2 項）</span>
+                </span>
+                <span id="arrow-3" class="text-xs font-extrabold text-brandBlue">點擊展開 ▾</span>
+              </button>
+              <div id="drawer-3" class="hidden border-t border-slate-200 bg-white px-3.5 py-2.5 space-y-2 text-xs sm:text-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-ink">重大傷病定期健康保險附約</span>
+                  <span class="font-bold text-brandBlue shrink-0">重大傷病一次金 50 萬元</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-ink">癌症醫療健康保險附約</span>
+                  <span class="font-bold text-brandBlue shrink-0">初期 5 萬・輕度 10 萬・重度 50 萬</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 項目 04 -->
+      <article
+        id="card-04"
+        onclick="toggleCard(4)"
+        class="cursor-pointer rounded-2xl bg-white border-2 border-slate-200 hover:border-brandBlue/50 shadow-sm p-4 sm:p-5 flex flex-col justify-between transition"
+      >
+        <div>
+          <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
+            <div class="flex items-center gap-2">
+              <span class="rounded-md bg-brandBlue px-2.5 py-1 text-xs font-extrabold text-white whitespace-nowrap">項目 04</span>
+              <h3 class="text-base sm:text-lg font-extrabold text-ink">意外防護與家庭責任壽險</h3>
+            </div>
+            <button
+              id="card-toggle-btn-4"
+              type="button"
+              onclick="event.stopPropagation(); toggleCard(4);"
+              class="rounded-lg bg-brandBlueSoft px-3 py-1.5 text-xs font-bold text-brandBlueDark hover:bg-blue-100 transition whitespace-nowrap"
+            >
+              檢視規劃補強後 ➔
+            </button>
+          </div>
+
+          <!-- 原保單既有保障 -->
+          <div id="orig-4" class="mt-3">
+            <div class="flex items-center gap-1.5 text-xs sm:text-sm font-extrabold text-brandBlueDark mb-2.5">
+              <span class="h-2 w-2 rounded-full bg-brandBlue"></span>
+              <span>原保單既有保障</span>
+            </div>
+            <dl class="divide-y divide-slate-100 text-sm sm:text-[15px]">
+              <div class="py-2 flex items-center justify-between gap-3">
+                <dt class="text-muted whitespace-nowrap">壽險保障額度：</dt>
+                <dd class="font-extrabold text-dangerRed text-right whitespace-nowrap">10 萬元</dd>
+              </div>
+              <div class="py-2 flex items-center justify-between gap-3">
+                <dt class="text-muted whitespace-nowrap">意外身故／失能保障：</dt>
+                <dd class="font-extrabold text-dangerRed text-right whitespace-nowrap">未涵蓋</dd>
+              </div>
+              <div class="py-2 flex items-center justify-between gap-3">
+                <dt class="text-muted whitespace-nowrap">家庭責任與第三人責任：</dt>
+                <dd class="font-extrabold text-dangerRed text-right whitespace-nowrap">未涵蓋</dd>
+              </div>
+            </dl>
+            <div class="mt-2 rounded-xl bg-dangerSoft border border-red-200/80 px-3.5 py-2.5 text-xs sm:text-sm text-dangerRed font-medium leading-relaxed">
+              ⚠ 壽險僅 10 萬元且缺乏意外與家庭責任保障，面對突發意外或家庭經濟責任時緩衝空間有限。
+            </div>
+          </div>
+
+          <!-- 規劃補強後總保障 -->
+          <div id="upg-4" class="mt-3 hidden">
+            <div class="flex items-center gap-1.5 text-xs sm:text-sm font-extrabold text-brandBlue mb-2.5">
+              <span class="h-2 w-2 rounded-full bg-brandGold"></span>
+              <span>規劃補強後總保障</span>
+            </div>
+
+            <div class="rounded-xl bg-gradient-to-br from-brandBlueDark to-brandBlue p-4 text-white shadow-inner">
+              <dl class="divide-y divide-white/15">
+                <div class="py-2 first:pt-0 flex items-center justify-between gap-2">
+                  <dt class="text-sm sm:text-base font-semibold text-white whitespace-nowrap">壽險保障額度</dt>
+                  <dd class="text-right whitespace-nowrap">
+                    <span class="text-xs text-white/85 mr-1.5">原 10 萬 ➔</span>
+                    <span class="text-base sm:text-[17px] font-extrabold text-brandGold">110 萬元</span>
+                  </dd>
+                </div>
+                <div class="py-2 flex items-center justify-between gap-2">
+                  <dt class="text-sm sm:text-base font-semibold text-white whitespace-nowrap">意外身故／失能</dt>
+                  <dd class="text-right whitespace-nowrap">
+                    <span class="text-xs text-white/85 mr-1.5">原未涵蓋 ➔</span>
+                    <span class="text-base sm:text-[17px] font-extrabold text-brandGold">100 萬元</span>
+                  </dd>
+                </div>
+                <div class="py-2 last:pb-0 flex items-center justify-between gap-2">
+                  <dt class="text-sm sm:text-base font-semibold text-white whitespace-nowrap">家庭責任保障</dt>
+                  <dd class="text-right whitespace-nowrap">
+                    <span class="text-xs text-white/85 mr-1.5">原未涵蓋 ➔</span>
+                    <span class="text-base sm:text-[17px] font-extrabold text-brandGold">最高 100 萬元</span>
+                  </dd>
+                </div>
+              </dl>
+              <p class="mt-2.5 pt-2 border-t border-white/15 text-xs text-white/85">
+                ※ 含意外傷害實支實付與特定交通意外加倍保障。
+              </p>
+            </div>
+
+            <!-- 可點擊滑開的本次新增規劃明細（預設收合） -->
+            <div onclick="event.stopPropagation();" class="mt-3 rounded-xl border border-slate-200 bg-slate-50/90 overflow-hidden">
+              <button
+                type="button"
+                onclick="toggleDrawer('drawer-4', 'arrow-4')"
+                class="w-full px-3.5 py-2.5 flex items-center justify-between text-xs sm:text-sm font-bold text-brandBlueDark hover:bg-slate-100 transition"
+              >
+                <span class="flex items-center gap-1.5">
+                  <span class="h-2 w-2 rounded-full bg-brandBlue"></span>
+                  <span>本次新增規劃明細（3 項）</span>
+                </span>
+                <span id="arrow-4" class="text-xs font-extrabold text-brandBlue">點擊展開 ▾</span>
+              </button>
+              <div id="drawer-4" class="hidden border-t border-slate-200 bg-white px-3.5 py-2.5 space-y-2 text-xs sm:text-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-ink">定期壽險附約</span>
+                  <span class="font-bold text-brandBlue shrink-0">壽險保額 100 萬元</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-ink">個人傷害保險附約</span>
+                  <span class="font-bold text-brandBlue shrink-0">意外身故/失能 100 萬＋傷害實支</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-ink">家庭責任保險附約</span>
+                  <span class="font-bold text-brandBlue shrink-0">第三人責任最高 100 萬元</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- 底部總結專區：現有保單優點 & 建議規劃方向（預設收合） -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+
+      <!-- 現有保單優點 -->
+      <div class="rounded-2xl bg-white border border-slate-200 shadow-sm overflow-hidden">
+        <button
+          type="button"
+          onclick="toggleDrawer('summary-pros', 'pros-arrow')"
+          class="w-full p-4 sm:p-5 flex items-center justify-between text-left hover:bg-slate-50 transition"
+        >
+          <div class="flex items-center gap-2">
+            <span class="flex h-6 w-6 items-center justify-center rounded-full bg-brandGreenSoft text-brandGreenDark text-xs font-extrabold">✓</span>
+            <span class="text-base font-extrabold text-ink">現有保單優點</span>
+          </div>
+          <span id="pros-arrow" class="text-xs font-bold text-brandBlueDark">展開 ▾</span>
+        </button>
+
+        <div id="summary-pros" class="hidden px-4 sm:px-5 pb-4 sm:pb-5 pt-1 border-t border-slate-100 space-y-3 text-xs sm:text-sm text-muted leading-relaxed">
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li>民國 96 年投保之既有主約即將期滿，未來保費負擔減輕，原有醫療與癌症基礎可作為底氣。</li>
+            <li>既有住院日額與出院療養具備一定日常住院補貼基礎，保留後可與新規劃互補。</li>
+          </ul>
+          <div class="pt-1">
+            <a
+              href="https://drive.google.com/file/d/17DoqFM1sv11Q9R1upNjHvrfZxR5lWF6r/view?usp=drivesdk"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 rounded-xl border border-brandBlue/30 bg-brandBlueSoft px-3.5 py-2 text-xs sm:text-sm font-bold text-brandBlueDark hover:bg-blue-100 transition"
+            >
+              <span>目前保單健檢（115 年）</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 建議規劃方向 -->
+      <div class="rounded-2xl bg-white border border-slate-200 shadow-sm overflow-hidden">
+        <button
+          type="button"
+          onclick="toggleDrawer('summary-plan', 'plan-arrow')"
+          class="w-full p-4 sm:p-5 flex items-center justify-between text-left hover:bg-slate-50 transition"
+        >
+          <div class="flex items-center gap-2">
+            <span class="flex h-6 w-6 items-center justify-center rounded-full bg-brandGoldSoft text-amber-800 text-xs font-extrabold">➤</span>
+            <span class="text-base font-extrabold text-ink">建議規劃方向</span>
+          </div>
+          <span id="plan-arrow" class="text-xs font-bold text-brandBlueDark">展開 ▾</span>
+        </button>
+
+        <div id="summary-plan" class="hidden px-4 sm:px-5 pb-4 sm:pb-5 pt-1 border-t border-slate-100 space-y-3 text-xs sm:text-sm text-muted leading-relaxed">
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li>拉高住院雜費限額與門診手術實支，補齊現代自費醫材與門診手術給付缺口。</li>
+            <li>補強重大傷病與防癌一次金，並完善意外防護與家庭責任保障，建構完整防護網。</li>
+          </ul>
+          <div class="pt-1">
+            <a
+              href="https://drive.google.com/file/d/1vuEuxSK1PG-lmSRDunGhLSOvMbty6l23/view?usp=drivesdk"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 rounded-xl bg-brandBlue px-3.5 py-2 text-xs sm:text-sm font-bold text-white shadow-sm hover:bg-brandBlueDark transition"
+            >
+              <span>基礎醫療建議規劃書</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 頁尾顧問資訊 -->
+    <footer class="rounded-2xl bg-white border border-slate-200 px-4 py-3 text-center text-xs text-muted">
+      專屬保險規劃顧問：<strong class="text-brandBlueDark font-bold">陳姵彣</strong>・本檢視資料僅供個人保障檢視與規劃參考，實際給付內容以正式保單條款為準。
+    </footer>
+
+  </div>
+
+  <script>
+    const ACCESS_PASSCODE = '0880823';
+    const STORAGE_KEY = 'vip101_unlocked_chang_yi_chi';
+
+    const cardStates = {
+      1: false,
+      2: false,
+      3: false,
+      4: false
+    };
+
+    function unlockApp() {
+      sessionStorage.setItem(STORAGE_KEY, '1');
+      document.getElementById('lock-screen').classList.add('hidden');
+      document.getElementById('main-app').classList.remove('hidden');
+    }
+
+    document.getElementById('unlock-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const input = document.getElementById('passcode-input');
+      const errorEl = document.getElementById('passcode-error');
+      const lockCard = document.getElementById('lock-card');
+
+      if (input.value.trim() === ACCESS_PASSCODE) {
+        errorEl.classList.add('hidden');
+        unlockApp();
+      } else {
+        errorEl.classList.remove('hidden');
+        lockCard.classList.remove('shake');
+        void lockCard.offsetWidth;
+        lockCard.classList.add('shake');
+        input.value = '';
+        input.focus();
+      }
+    });
+
+    if (sessionStorage.getItem(STORAGE_KEY) === '1') {
+      unlockApp();
+    } else {
+      setTimeout(() => document.getElementById('passcode-input')?.focus(), 100);
+    }
+
+    function renderCard(id) {
+      const isUpgraded = cardStates[id];
+      const cardEl = document.getElementById(`card-0${id}`);
+      const origEl = document.getElementById(`orig-${id}`);
+      const upgEl = document.getElementById(`upg-${id}`);
+      const btnEl = document.getElementById(`card-toggle-btn-${id}`);
+
+      if (isUpgraded) {
+        origEl.classList.add('hidden');
+        upgEl.classList.remove('hidden');
+        cardEl.classList.remove('border-slate-200');
+        cardEl.classList.add('border-brandBlue');
+        btnEl.textContent = '↺ 切回原保單狀態';
+        btnEl.className = 'rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-bold text-slate-600 hover:bg-slate-200 transition whitespace-nowrap';
+      } else {
+        upgEl.classList.add('hidden');
+        origEl.classList.remove('hidden');
+        cardEl.classList.remove('border-brandBlue');
+        cardEl.classList.add('border-slate-200');
+        btnEl.textContent = '檢視規劃補強後 ➔';
+        btnEl.className = 'rounded-lg bg-brandBlueSoft px-3 py-1.5 text-xs font-bold text-brandBlueDark hover:bg-blue-100 transition whitespace-nowrap';
+      }
+
+      syncGlobalButtons();
+    }
+
+    function toggleCard(id) {
+      cardStates[id] = !cardStates[id];
+      renderCard(id);
+    }
+
+    function setAllMode(mode) {
+      const target = mode === 'upgraded';
+      [1, 2, 3, 4].forEach((id) => {
+        cardStates[id] = target;
+        renderCard(id);
+      });
+    }
+
+    function syncGlobalButtons() {
+      const allUpgraded = [1, 2, 3, 4].every((id) => cardStates[id]);
+      const btnOrig = document.getElementById('btn-all-original');
+      const btnUpg = document.getElementById('btn-all-upgraded');
+
+      if (allUpgraded) {
+        btnUpg.className = 'rounded-lg bg-brandBlue px-3.5 py-2 text-xs sm:text-sm font-bold text-white shadow-sm hover:bg-brandBlueDark transition whitespace-nowrap';
+        btnOrig.className = 'rounded-lg border border-brandBlue bg-white px-3.5 py-2 text-xs sm:text-sm font-bold text-brandBlue hover:bg-brandBlueSoft transition whitespace-nowrap';
+      } else {
+        btnOrig.className = 'rounded-lg bg-brandBlue px-3.5 py-2 text-xs sm:text-sm font-bold text-white shadow-sm hover:bg-brandBlueDark transition whitespace-nowrap';
+        btnUpg.className = 'rounded-lg border border-brandBlue bg-white px-3.5 py-2 text-xs sm:text-sm font-bold text-brandBlue hover:bg-brandBlueSoft transition whitespace-nowrap';
+      }
+    }
+
+    function toggleDrawer(bodyId, arrowId) {
+      const body = document.getElementById(bodyId);
+      const arrow = document.getElementById(arrowId);
+      const isHidden = body.classList.contains('hidden');
+
+      if (isHidden) {
+        body.classList.remove('hidden');
+        if (arrow) {
+          arrow.textContent = arrow.textContent.includes('展開') ? '點擊收合 ▴' : '收合 ▴';
+        }
+      } else {
+        body.classList.add('hidden');
+        if (arrow) {
+          arrow.textContent = arrow.textContent.includes('收合') && arrow.textContent.startsWith('點擊')
+            ? '點擊展開 ▾'
+            : '展開 ▾';
+        }
+      }
+    }
+  </script>
+</body>
+</html>
